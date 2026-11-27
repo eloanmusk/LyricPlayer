@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Build output
+dist/
+.build/
+*.o
+
+# Local-only files
+README.txt
+_optional/
